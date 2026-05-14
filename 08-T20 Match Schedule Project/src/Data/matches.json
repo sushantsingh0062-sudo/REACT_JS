@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "team1": "India",
+    "team2": "Pakistan",
+    "date": "10 May - 7:30 PM",
+    "stadium": "Wankhede Stadium",
+    "status": "LIVE",
+    "image": "https://i.pinimg.com/736x/92/bc/af/92bcaf01a9ebdbba68a7810b04506030.jpg"
+  },
+
+  {
+    "id": 2,
+    "team1": "England",
+    "team2": "Australia",
+    "date": "12 May - 6:00 PM",
+    "stadium": "Lord's Cricket Ground",
+    "status": "UPCOMING",
+    "image": "https://i.pinimg.com/1200x/6a/b1/ec/6ab1ec73e4bfd773fa57f0ff45ab35c7.jpg"
+  },
+
+  {
+    "id": 3,
+    "team1": "Pakistan",
+    "team2": "England",
+    "date": "14 May - 8:00 PM",
+    "stadium": "Eden Park",
+    "status": "LIVE",
+    "image": "https://i.pinimg.com/736x/2d/3d/27/2d3d27e1b4831f90e62f5f0095c2aeaa.jpg"
+  },
+
+  {
+    "id": 4,
+    "team1": "Sri Lanka",
+    "team2": "Bangladesh",
+    "date": "15 May - 4:00 PM",
+    "stadium": "Colombo Stadium",
+    "status": "UPCOMING",
+    "image": "https://i.pinimg.com/736x/bf/d0/e4/bfd0e459f4a36a1ce3393737bbc5eacb.jpg"
+  },
+
+  {
+    "id": 5,
+    "team1": "Afghanistan",
+    "team2": "Pakistan",
+    "date": "17 May - 5:00 PM",
+    "stadium": "Dubai Stadium",
+    "status": "LIVE",
+    "image": "https://i.pinimg.com/736x/7b/3f/2c/7b3f2c79724a18cdb22bd4ccd7fbe0ed.jpg"
+  },
+
+  {
+    "id": 6,
+    "team1": "Afghanistan",
+    "team2": "Ireland",
+    "date": "18 May - 3:00 PM",
+    "stadium": "National Stadium",
+    "status": "UPCOMING",
+    "image": "https://i.pinimg.com/736x/5b/83/15/5b8315a9f599e482598bc88648233e5c.jpg"
+  },
+
+  {
+    "id": 7,
+    "team1": "Zimbabwe",
+    "team2": "India",
+    "date": "19 May - 7:00 PM",
+    "stadium": "Harare Stadium",
+    "status": "LIVE",
+    "image": "https://i.pinimg.com/1200x/b6/0f/82/b60f825f13abfed09e6e9f5cb5223a6a.jpg"
+  },
+
+  {
+    "id": 8,
+    "team1": "India",
+    "team2": "New Zealand",
+    "date": "20 May - 6:30 PM",
+    "stadium": "Sharjah Stadium",
+    "status": "UPCOMING",
+    "image": "https://i.pinimg.com/736x/3b/b3/65/3bb3658f854e2e741394ee5b58f7df95.jpg"
+  }
+]
